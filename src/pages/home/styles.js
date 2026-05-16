@@ -1,5 +1,7 @@
 import styled from "styled-components";
 
+//exportando minha variável Container que recebe o objeto styled e a chamada da função .div`a crase é usada para substituir o "", pois aqui a gente insere código css
+// então com "aspas" normais,ia ser muito difícil trabalhar, a crase permite essa libertade a mais, possibilitanto o css multilinha `
 export const Container = styled.div`
   min-height: 100vh;
   background: #0f172a;
@@ -129,7 +131,7 @@ export const NoteCard = styled.div`
 
   transition: 0.2s;
 
-  background-color: ${(props)=>props.themeColor};
+  background-color: ${(props) => props.themeColor};
 
   &:hover {
     transform: translateY(-4px);
